@@ -8,8 +8,8 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@auth0/auth0-spa-js": "2.30.0",
-    "@playwright/test": "1.65.1",
+    "@auth0/auth0-spa-js": "2.31.0",
+    "@playwright/test": "1.65.2",
     "oidc-client-ts": "3.5.0"
   }
 }
